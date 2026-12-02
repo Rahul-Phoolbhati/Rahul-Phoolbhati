@@ -27,13 +27,13 @@ You can click the Preview link to take a look at your changes.
 
 ![](https://komarev.com/ghpvc/?username=Rahul-Phoolbhati&color=brightgreen)
 
-- 🏢 SDE-Platform at One Impression (Building AI Enabled Creator Economy).
+- 🏢 SDE-AI Platform at PocketFM & ex-One Impression (Building AI Enabled Content Economy).
 - 📘 Graduate from [Nitj](https://www.nitj.ac.in/)
-- 🔭 Focusing on FullStack (Frontend + Backend + DevOps).😎
+- 🔭 Focusing on Low level + Backend + DevOps.😎
 - 🌱 Trying to make things scalable.
 <!-- 💻 I love exploring new tech stacks and building cool stuff. -->
 - 📰 Reading people whenever possible , love to talk about psychology ❤.
-- 📝 Read my blogs - [Personal-Site](https://rahul-phoolbhati.github.io/blog_content) [Hashnode](https://hashnode.com/@RahulLrnit)
+- 📝 Read my blogs - [Medium](https://medium.com/@rahulphulbhati) [Personal-Site](https://rahul-phoolbhati.github.io/blog_content) [Hashnode](https://hashnode.com/@RahulLrnit)
  <!---
 - 🥅 2026 Goals: Learn Cloud.
 --->
